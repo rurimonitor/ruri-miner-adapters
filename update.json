@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "latest_version": "0.2.105",
-  "github_latest_version": "0.1.2",
-  "notice_id": "beta2-0.2.105-catalog-0.1.2",
+  "latest_version": "0.2.107",
+  "version_code": 112,
+  "notice_id": "app-0.2.107-112",
   "new_pools": 0,
-  "message_ko": "Beta 2 업데이트: App Open 광고 18시간 간격, 홈 전면광고 10회+3분 카운트 정책, 마이너 상태기록 필터 개선, 배포 빌드 R8/리소스 최적화를 적용했습니다. 원격 풀/API 카탈로그는 0.1.2를 유지합니다.",
-  "message_en": "Beta 2 update: adds an 18-hour App Open ad interval, the Home interstitial 10-count + 3-minute policy, compact miner-history filters, and R8/resource optimization for release builds. Remote pool/API catalog remains 0.1.2.",
-  "release_url": "https://github.com/rurimonitor/ruri-miner-adapters/releases"
+  "message_ko": "신규 채굴풀 지원 및 운영 방식 개선: 기존 리워드 광고와 시청 보상 유지, 쿠폰 입력 종료, 풀/API 내장 설정 및 앱 업데이트 간소화. Google Play에서 업데이트 가능 여부를 확인하세요.",
+  "message_en": "New mining-pool support and simpler updates. Rewarded ads and earned unlocks remain; coupon entry is retired and pool/API settings ship with the app. Check availability in Google Play.",
+  "release_url": "https://play.google.com/store/apps/details?id=com.rurisong.ruriminermonitor"
 }
